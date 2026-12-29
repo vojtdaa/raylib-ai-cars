@@ -1,0 +1,19 @@
+# Build artifacts
+*.exe
+*.out
+*.o
+*.a
+*.lib
+/bin/
+/build/
+/obj/
+
+# IDE & Editor settings
+.vscode/
+.vs/
+*.sln
+*.slnx
+*.vcxproj
+*.filters
+*.user
+.DS_Store
